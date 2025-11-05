@@ -1,38 +1,147 @@
+/* COlor */
+/* RED BF382A */
+/* RED 2 EF7079 */
+/* Brown 683531 */
+/* Pale F7E8C3 */
+
+@import "@fontsource/momo-signature";
+@import "@fontsource-variable/montserrat";
 .App {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("./assets/bg.jpg");
+  /* background-color: aqua; */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.body {
+  margin: 0;
+  padding: 0;
+}
+
+/* sidebar main */
+.navbar {
+  height: 10px;
+  width: 100vw;
+  justify-content: space-between;
+  color: white;
+  display: flex;
+}
+
+/* list styling */
+.navbar-list {
+  justify-content: flex-end;
+  display: flex;
+  list-style: none;
+  padding: 0;
+  flex: 1;
+  margin: 20px 100px;
+}
+
+.navbar-list .row {
+  align-items: center;
+  display: flex;
+  height: 30px;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logo {
+  margin: 20px 100px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.logo1 {
+  font-size: 14px;
+  font-family: "Montserrat Variable", sans-serif;
+}
+.logo2 {
+  font-size: 20px;
+  font-family: "Momo Signature", sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.row .title {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navbar-list #active {
+  border: 1px solid white;
+  border-radius: 10px;
+}
+
+/* overlay for mobile */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 50;
+}
+
+.navbar-list .row-company {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  height: 50px;
+  padding: 0 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.companies {
+  flex: 70%;
+  display: grid;
+  place-items: center;
+}
+
+.appsIcon {
+  flex: 5%;
+  display: grid;
+  place-items: center;
+}
+
+.homecard {
+  height: auto;
+  width: auto;
+  margin: 400px 100px;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  padding: 20px 70px;
+}
+
+.row-title {
+  display: flex;
+  align-items: center;
+}
+
+.homecard .welcome {
+  font-family: "Momo Signature", sans-serif;
+  font-size: 35px;
+  margin-bottom: -10px;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.homecard .home-title1 {
+  margin-right: 10px;
+  color: #bf382a;
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Montserrat Variable", sans-serif;
+}
+.homecard .home-title2 {
+  color: #bf382a;
+  font-size: 48px;
+  font-weight: 700;
+  font-family: "Montserrat Variable", sans-serif;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.homecard .tagline {
+  color: white;
+  font-size: 20px;
+  text-align: end;
 }
